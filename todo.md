@@ -3,5 +3,5 @@
 - [x] 加速添加设备
 - [ ] IR?
 - [ ] binary sensor/washer
-- [ ] cuco.plug.cp2
-- [ ] cover
+- [x] cuco.plug.cp2
+- [x] cover
