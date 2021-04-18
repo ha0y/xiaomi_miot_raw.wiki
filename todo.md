@@ -1,7 +1,4 @@
 - [ ] 尽可能移除 `:=` 使兼容 python 3.7
-- [x] 风扇风速
-- [x] 加速添加设备
 - [ ] IR?
 - [ ] binary sensor/washer
-- [x] cuco.plug.cp2
-- [x] cover
+- [ ] action 服务
