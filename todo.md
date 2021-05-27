@@ -1,4 +1,5 @@
 - [ ] RPC
-- [ ] 尽可能移除 `:=` 使兼容 python 3.7
+- [ ] i18n
+- [ ] 日志调取优化
 - [ ] IR?
 - [ ] binary sensor/washer
